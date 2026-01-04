@@ -1,0 +1,28 @@
+# Virtual environments
+venv/
+.env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Vector DB / embeddings (optional, keep if you want)
+vector_db/
+.chroma/
+
+# OS
+.DS_Store
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Data
+data/*.pdf
+
+# Vector DB / embeddings
+vector/db/
+*.db
+
+# Environment
+.env
